@@ -412,7 +412,7 @@
 
     <form id="teklif" class="rv" style="--d:.1s" novalidate>
       <h3>Proje ve teklif talebi</h3>
-      <p class="note" id="formNote">Form, yazdıklarınızı e-posta uygulamanızda hazır bir ileti olarak açar; dosyalarınızı o iletiye ekleyebilirsiniz.</p>
+      <p class="note" id="formNote">Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp'a ekleyebilirsiniz.</p>
       <div class="hp" aria-hidden="true"><label>Web siteniz<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
       <div class="f2">
         <label><span>Adınız soyadınız *</span><input name="ad" type="text" required autocomplete="name" placeholder="Ad Soyad"></label>
@@ -432,7 +432,7 @@
         </select>
       </label>
       <label><span>Talep detayları *</span><textarea name="mesaj" required placeholder="Parça, malzeme, adet, tolerans ve termin bilgisi…"></textarea></label>
-      <button class="btn btn-p" type="submit"><span id="formBtn">Talebi e-posta olarak hazırla</span> <svg><use href="#arr"/></svg></button>
+      <button class="btn btn-p" type="submit"><span id="formBtn">Talebi gönder</span> <svg><use href="#arr"/></svg></button>
       <p id="formMsg" role="status" hidden></p>
     </form>
   </div>
@@ -506,7 +506,7 @@
   });
 
   // form: FORM_UC doluysa talebi doğrudan gönderir; boşsa ya da hata olursa e-posta iletisine dönüştürür
-  var FORM_UC='';
+  var FORM_UC='https://script.google.com/macros/s/AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec';
   var form=document.getElementById('teklif'),msg=document.getElementById('formMsg'),t0=Date.now(),busy=false;
   var btn=document.getElementById('formBtn');
   if(FORM_UC){btn.textContent='Talebi gönder';document.getElementById('formNote').textContent='Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp\'a ekleyebilirsiniz.'}
