@@ -255,6 +255,10 @@ form .btn{width:100%;justify-content:center;margin-top:6px}
 .rv.in{opacity:1;transform:none}
 .no-js .rv{opacity:1;transform:none}
 
+/* WhatsApp düğmesi */
+.wa{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 16px;background:#1faa55;color:#fff;font-family:var(--head);font-stretch:108%;font-weight:650;font-size:15px;box-shadow:0 10px 30px rgba(10,18,29,.28);transition:transform .2s,background .2s}
+.wa svg{width:26px;height:26px;fill:currentColor;flex:none}
+.wa:hover{background:#17924a;transform:translateY(-2px)}
 @media (max-width:1060px){
   .hero-grid{grid-template-columns:1fr}
   .draw{max-width:640px}
@@ -287,6 +291,13 @@ form .btn{width:100%;justify-content:center;margin-top:6px}
   .model p{max-height:none;opacity:1}
 }
 @media (max-width:620px){
+  .ftr{padding-bottom:96px}
+  .ftr li{margin-bottom:0}
+  .ftr li a{display:inline-block;padding:10px 0}
+  .ftr li:not(:has(a)){padding:6px 0}
+  .cinfo a{display:inline-block;padding:9px 0 8px}
+  .wa{width:54px;padding:0;justify-content:center}
+  .wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   body{font-size:16px}
   .caps,.models,.f2,.ftr-g{grid-template-columns:1fr}
   .f2{gap:0}
