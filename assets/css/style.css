@@ -255,6 +255,8 @@ form .btn{width:100%;justify-content:center;margin-top:6px}
 .rv.in{opacity:1;transform:none}
 .no-js .rv{opacity:1;transform:none}
 
+.dots{display:none}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 /* WhatsApp düğmesi */
 .wa{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));z-index:60;display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 20px 0 16px;background:#1faa55;color:#fff;font-family:var(--head);font-stretch:108%;font-weight:650;font-size:15px;box-shadow:0 10px 30px rgba(10,18,29,.28);transition:transform .2s,background .2s}
 .wa svg{width:26px;height:26px;fill:currentColor;flex:none}
@@ -299,7 +301,17 @@ form .btn{width:100%;justify-content:center;margin-top:6px}
   .wa{width:54px;padding:0;justify-content:center}
   .wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   body{font-size:16px}
-  .caps,.models,.f2,.ftr-g{grid-template-columns:1fr}
+  .f2,.ftr-g{grid-template-columns:1fr}
+  /* kartlar: yana kaydırmalı şerit; komşu kart iki yanda eşit görünür */
+  .caps,.models{--side:calc(var(--pad) + 14px);display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-inline:calc(var(--pad) * -1);padding-inline:var(--side);scroll-padding-inline:var(--side);background:none;border:0}
+  .caps::-webkit-scrollbar,.models::-webkit-scrollbar{display:none}
+  .caps>*,.models>*{flex:0 0 calc(100vw - var(--side) * 2);scroll-snap-align:center;scroll-snap-stop:always}
+  .caps .rv,.models .rv{opacity:1;transform:none;transition:none}
+  .cap{border:1px solid var(--line)}
+  .cap .b{padding:22px 20px 24px}
+  .dots{display:flex;justify-content:center;gap:8px;margin-top:18px}
+  .dots i{width:7px;height:7px;background:currentColor;opacity:.25;transition:opacity .2s,width .2s}
+  .dots i.on{opacity:1;width:22px;background:var(--orange)}
   .f2{gap:0}
   .model{aspect-ratio:4/3.4}
   .brand small{display:none}

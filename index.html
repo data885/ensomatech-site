@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1211">
+<link rel="stylesheet" href="assets/css/style.css?v=1211b">
 <script>document.documentElement.classList.remove('no-js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Ensoma Tech","url":"https://ensomatech.com/","logo":"https://ensomatech.com/assets/i/mark.png","slogan":"Engineering • Software • Machinery","description":"Mekanik tasarım, tersine mühendislik, otomasyon yazılımı ve hassas CNC talaşlı imalat.","email":"info@ensomatech.com","telephone":"+905333058672","address":{"@type":"PostalAddress","streetAddress":"Aydıntepe Mah. Hudut Sok. No:1/4","addressLocality":"Tuzla","addressRegion":"İstanbul","addressCountry":"TR"},"brand":{"@type":"Brand","name":"HBOT Chamber Tech","url":"https://hbotchambertech.com"}}
@@ -412,7 +412,8 @@
 
     <form id="teklif" class="rv" style="--d:.1s" novalidate>
       <h3>Proje ve teklif talebi</h3>
-      <p class="note">Form, yazdıklarınızı e-posta uygulamanızda hazır bir ileti olarak açar; dosyalarınızı o iletiye ekleyebilirsiniz.</p>
+      <p class="note" id="formNote">Form, yazdıklarınızı e-posta uygulamanızda hazır bir ileti olarak açar; dosyalarınızı o iletiye ekleyebilirsiniz.</p>
+      <div class="hp" aria-hidden="true"><label>Web siteniz<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
       <div class="f2">
         <label><span>Adınız soyadınız *</span><input name="ad" type="text" required autocomplete="name" placeholder="Ad Soyad"></label>
         <label><span>Firma</span><input name="firma" type="text" autocomplete="organization" placeholder="Firma adı"></label>
@@ -431,7 +432,7 @@
         </select>
       </label>
       <label><span>Talep detayları *</span><textarea name="mesaj" required placeholder="Parça, malzeme, adet, tolerans ve termin bilgisi…"></textarea></label>
-      <button class="btn btn-p" type="submit">Talebi e-posta olarak hazırla <svg><use href="#arr"/></svg></button>
+      <button class="btn btn-p" type="submit"><span id="formBtn">Talebi e-posta olarak hazırla</span> <svg><use href="#arr"/></svg></button>
       <p id="formMsg" role="status" hidden></p>
     </form>
   </div>
@@ -495,16 +496,39 @@
   // hizmet satırı tıklanınca formda ilgili alanı seç
   document.querySelectorAll('[data-konu]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('konu');[].forEach.call(s.options,function(o){if(o.text===a.dataset.konu)s.value=o.value})})});
 
-  // form: sunucu yok; yazılanı e-posta iletisine dönüştürür
-  var form=document.getElementById('teklif'),msg=document.getElementById('formMsg');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    if(!form.checkValidity()){form.reportValidity();return}
-    var f=form.elements;
+  // kaydırmalı kart şeritleri: altına konum noktaları
+  document.querySelectorAll('.caps,.models').forEach(function(sc){
+    var d=document.createElement('div');d.className='dots';d.setAttribute('aria-hidden','true');
+    var k=[].slice.call(sc.children),pts=k.map(function(){var i=document.createElement('i');d.appendChild(i);return i});
+    sc.after(d);
+    function upd(){var m=sc.scrollLeft+sc.clientWidth/2,b=0,bd=1e9;k.forEach(function(el,n){var x=Math.abs(el.offsetLeft+el.offsetWidth/2-m);if(x<bd){bd=x;b=n}});pts.forEach(function(p,n){p.classList.toggle('on',n===b)})}
+    upd();sc.addEventListener('scroll',upd,{passive:true});
+  });
+
+  // form: FORM_UC doluysa talebi doğrudan gönderir; boşsa ya da hata olursa e-posta iletisine dönüştürür
+  var FORM_UC='';
+  var form=document.getElementById('teklif'),msg=document.getElementById('formMsg'),t0=Date.now(),busy=false;
+  var btn=document.getElementById('formBtn');
+  if(FORM_UC){btn.textContent='Talebi gönder';document.getElementById('formNote').textContent='Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp\'a ekleyebilirsiniz.'}
+  function say(m){msg.hidden=false;msg.textContent=m}
+  function posta(f){
     var body='Ad Soyad: '+f.ad.value+'\nFirma: '+(f.firma.value||'-')+'\nE-posta: '+f.eposta.value+'\nTelefon: '+(f.tel.value||'-')+'\nİlgilenilen alan: '+f.konu.value+'\n\n'+f.mesaj.value;
     window.location.href='mailto:info@ensomatech.com?subject='+encodeURIComponent('Teklif talebi — '+f.konu.value)+'&body='+encodeURIComponent(body);
-    msg.hidden=false;
-    msg.textContent='E-posta uygulamanızda ileti hazırlandı. Açılmadıysa talebinizi doğrudan info@ensomatech.com adresine gönderebilirsiniz.';
+    say('E-posta uygulamanızda ileti hazırlandı. Açılmadıysa talebinizi doğrudan info@ensomatech.com adresine gönderebilirsiniz.');
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(busy)return;
+    if(!form.checkValidity()){form.reportValidity();return}
+    var f=form.elements;
+    if(!FORM_UC){posta(f);return}
+    busy=true;btn.textContent='Gönderiliyor…';
+    fetch(FORM_UC,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ad:f.ad.value,firma:f.firma.value,eposta:f.eposta.value,tel:f.tel.value,konu:f.konu.value,mesaj:f.mesaj.value,website:f.website.value,sure:Math.round((Date.now()-t0)/1000),sayfa:location.href})})
+      .then(function(r){return r.json()}).then(function(j){
+        if(!j||!j.ok)throw new Error('ret');
+        form.reset();t0=Date.now();say('Talebiniz bize ulaştı. Mühendislik ekibimiz inceleyip size dönecek.');
+      }).catch(function(){posta(f)})
+      .then(function(){busy=false;btn.textContent='Talebi gönder'});
   });
 })();
 </script>
