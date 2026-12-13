@@ -7,6 +7,12 @@
 <meta name="description" content="Ensoma Tech; mekanik tasarım, tersine mühendislik, FEA analizi, otomasyon yazılımı ve hassas CNC talaşlı imalatı tek çatı altında yürütür. Hidrolik silindir, özel kam, mil ve yedek parça imalatı.">
 <meta name="theme-color" content="#0a121d">
 <link rel="canonical" href="https://ensomatech.com/">
+<link rel="alternate" hreflang="tr" href="https://ensomatech.com/">
+<link rel="alternate" hreflang="en" href="https://ensomatech.com/en/">
+<link rel="alternate" hreflang="de" href="https://ensomatech.com/de/">
+<link rel="alternate" hreflang="ru" href="https://ensomatech.com/ru/">
+<link rel="alternate" hreflang="ar" href="https://ensomatech.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://ensomatech.com/en/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ensomatech.com/">
 <meta property="og:image" content="https://ensomatech.com/assets/i/og.jpg">
@@ -21,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=1211b">
+<link rel="stylesheet" href="assets/css/style.css?v=1213">
 <script>document.documentElement.classList.remove('no-js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Ensoma Tech","url":"https://ensomatech.com/","logo":"https://ensomatech.com/assets/i/mark.png","slogan":"Engineering • Software • Machinery","description":"Mekanik tasarım, tersine mühendislik, otomasyon yazılımı ve hassas CNC talaşlı imalat.","email":"info@ensomatech.com","telephone":"+905333058672","address":{"@type":"PostalAddress","streetAddress":"Aydıntepe Mah. Hudut Sok. No:1/4","addressLocality":"Tuzla","addressRegion":"İstanbul","addressCountry":"TR"},"brand":{"@type":"Brand","name":"HBOT Chamber Tech","url":"https://hbotchambertech.com"}}
@@ -47,6 +53,7 @@
       <a href="#talasli-imalat">Talaşlı İmalat</a>
       <a href="#markamiz-hbot">HBOT Chamber Tech</a>
       <a href="#iletisim" class="btn btn-p">Teklif Alın</a>
+      <div class="lang" role="group" aria-label="Dil seçimi"><a href="./" lang="tr" hreflang="tr" aria-current="page">TR</a><a href="en/" lang="en" hreflang="en">EN</a><a href="de/" lang="de" hreflang="de">DE</a><a href="ru/" lang="ru" hreflang="ru">RU</a><a href="ar/" lang="ar" hreflang="ar">AR</a></div>
     </nav>
   </div>
 </header>
@@ -72,40 +79,31 @@
         </div>
       </div>
 
-      <!-- Temsili teknik resim: hidrolik silindir kesiti -->
       <div class="draw" aria-hidden="true">
         <svg viewBox="0 84 640 356">
           <defs>
             <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#7fa6d8" stroke-width=".8"/></pattern>
             <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1l7 3-7 3z" fill="#f47b20"/></marker>
           </defs>
-          <!-- eksen -->
           <line class="ctr f" x1="6" y1="210" x2="634" y2="210"/>
           <line class="ctr f" x1="46" y1="172" x2="46" y2="248"/>
           <line class="ctr f" x1="584" y1="170" x2="584" y2="250"/>
-          <!-- gövde -->
           <rect class="ln a" pathLength="1" x="96" y="150" width="328" height="120"/>
           <rect class="f" x="104" y="150" width="312" height="14" fill="url(#hatch)"/>
           <rect class="f" x="104" y="256" width="312" height="14" fill="url(#hatch)"/>
           <line class="thin a a2" pathLength="1" x1="104" y1="164" x2="416" y2="164"/>
           <line class="thin a a2" pathLength="1" x1="104" y1="256" x2="416" y2="256"/>
-          <!-- arka kapak + mafsal -->
           <rect class="ln a" pathLength="1" x="70" y="140" width="34" height="140"/>
           <circle class="ln a a2" pathLength="1" cx="46" cy="210" r="24"/>
           <circle class="ln a a3" pathLength="1" cx="46" cy="210" r="10.5"/>
-          <!-- ön kapak (salmastra) -->
           <rect class="ln a a2" pathLength="1" x="416" y="140" width="34" height="140"/>
-          <!-- piston -->
           <rect class="ln a a2" pathLength="1" x="232" y="164" width="38" height="92"/>
           <path class="thin a a3" pathLength="1" d="M241 164v92M251 164v92M261 164v92"/>
-          <!-- mil -->
           <path class="ln a a3" pathLength="1" d="M270 190H560M270 230H560"/>
           <circle class="ln a a3" pathLength="1" cx="584" cy="210" r="25"/>
           <circle class="ln a a3" pathLength="1" cx="584" cy="210" r="11"/>
-          <!-- portlar -->
           <path class="ln a a3" pathLength="1" d="M126 150v-18h20v18M376 150v-18h20v18"/>
 
-          <!-- ölçüler -->
           <g class="f f2">
             <path class="dim" d="M46 258V352M584 260V352"/>
             <line class="dim" x1="46" y1="344" x2="584" y2="344" marker-start="url(#ah)" marker-end="url(#ah)"/>
@@ -128,7 +126,6 @@
             <text class="t" x="60" y="324">HONLANMIŞ BORU</text>
           </g>
 
-          <!-- antet -->
           <g class="f f2">
             <rect class="thin" x="416" y="378" width="218" height="54"/>
             <path class="thin" d="M416 396h218M532 396v36"/>
@@ -155,7 +152,7 @@
   </div>
 </section>
 
-<!-- ÜÇ DİSİPLİN -->
+<!-- DISCIPLINES -->
 <section class="sec">
   <div class="wrap">
     <div class="sec-head">
@@ -188,7 +185,7 @@
   </div>
 </section>
 
-<!-- KURUMSAL -->
+<!-- ABOUT -->
 <section class="sec alt" id="kurumsal">
   <div class="wrap about">
     <figure class="photo rv">
@@ -211,7 +208,7 @@
   </div>
 </section>
 
-<!-- MÜHENDİSLİK -->
+<!-- ENGINEERING -->
 <section class="sec dark" id="muhendislik">
   <div class="wrap">
     <div class="sec-head">
@@ -269,7 +266,7 @@
   </div>
 </section>
 
-<!-- TALAŞLI İMALAT -->
+<!-- MANUFACTURING -->
 <section class="sec alt" id="talasli-imalat">
   <div class="wrap">
     <div class="sec-head">
@@ -284,34 +281,20 @@
       <article class="cap rv">
         <div class="m"><img src="assets/i/silindir.webp" alt="Hidrolik silindir" width="1100" height="614" loading="lazy"><span class="k">A.01</span></div>
         <div class="b"><h3>Hidrolik Silindir İmalat &amp; Revizyonu</h3><p>Özel ebat ve strokta tek ve çift etkili yüksek basınç silindirlerinin sıfırdan imalatı; honlanmış boru, krom kaplı taşlanmış mil ve sızdırmazlık revizyonu.</p><span class="tag">Sanayi ve iş makinaları</span></div>
-      </article>
-      <article class="cap rv" style="--d:.08s">
+      </article><article class="cap rv" style="--d:.08s">
         <div class="m"><img src="assets/i/kam.webp" alt="Özel tasarım kamlar" width="800" height="342" loading="lazy"><span class="k">A.02</span></div>
         <div class="b"><h3>Özel Tasarım Kamlar</h3><p>Otomatik dolum, paketleme ve montaj hatları için ebüşör kamları, dairesel hareket kamları, M kamlar ve tabla döndürme mekanizmaları.</p><span class="tag">Dolum ve paketleme</span></div>
-      </article>
-      <article class="cap rv" style="--d:.16s">
-        <div class="m bp">
-          <svg viewBox="0 0 220 130"><circle cx="110" cy="65" r="54"/><circle cx="110" cy="65" r="40"/><circle cx="110" cy="65" r="16"/><circle cx="110" cy="65" r="8"/><circle cx="110" cy="18" r="3.5"/><circle cx="150.7" cy="41.5" r="3.5"/><circle cx="150.7" cy="88.5" r="3.5"/><circle cx="110" cy="112" r="3.5"/><circle cx="69.3" cy="88.5" r="3.5"/><circle cx="69.3" cy="41.5" r="3.5"/><path class="c" d="M40 65h140M110 2v126"/><path class="d" d="M110 65l34-20h40"/></svg>
-          <span class="k">A.03</span>
-        </div>
+      </article><article class="cap rv" style="--d:.16s">
+        <div class="m bp"><svg viewBox="0 0 220 130"><circle cx="110" cy="65" r="54"/><circle cx="110" cy="65" r="40"/><circle cx="110" cy="65" r="16"/><circle cx="110" cy="65" r="8"/><circle cx="110" cy="18" r="3.5"/><circle cx="150.7" cy="41.5" r="3.5"/><circle cx="150.7" cy="88.5" r="3.5"/><circle cx="110" cy="112" r="3.5"/><circle cx="69.3" cy="88.5" r="3.5"/><circle cx="69.3" cy="41.5" r="3.5"/><path class="c" d="M40 65h140M110 2v126"/><path class="d" d="M110 65l34-20h40"/></svg><span class="k">A.03</span></div>
         <div class="b"><h3>Elektromanyetik Fren &amp; Kavrama</h3><p>Yay baskılı frenler, akım baskılı frenler ve kavramalar ile tozlu gergi kontrol sistemleri; güvenli duruş ve tork aktarımı için.</p><span class="tag">Tork ve güvenlik</span></div>
-      </article>
-      <article class="cap rv">
+      </article><article class="cap rv">
         <div class="m"><img src="assets/i/ekstruder.webp" alt="Ekstruder vida ve kovan parçaları" width="800" height="531" loading="lazy"><span class="k">A.04</span></div>
         <div class="b"><h3>Ekstruder Kovan &amp; Özel Miller</h3><p>Plastik ve kauçuk ekstrüzyon hatları için aşınmaya dayanıklı özel alaşımlı ekstruder vida, kovan ve tahrik milleri.</p><span class="tag">Islah çelikleri</span></div>
-      </article>
-      <article class="cap rv" style="--d:.08s">
-        <div class="m bp">
-          <svg viewBox="0 0 220 130"><path d="M24 50h34v-12h62v-10h50v74h-50v-10H58V80H24z"/><path d="M58 38v42M120 28v74"/><path class="c" d="M10 65h200"/><path class="d" d="M58 114h62M58 108v10M120 108v10M190 28v74M184 28h10M184 102h10"/></svg>
-          <span class="k">A.05</span>
-        </div>
+      </article><article class="cap rv" style="--d:.08s">
+        <div class="m bp"><svg viewBox="0 0 220 130"><path d="M24 50h34v-12h62v-10h50v74h-50v-10H58V80H24z"/><path d="M58 38v42M120 28v74"/><path class="c" d="M10 65h200"/><path class="d" d="M58 114h62M58 108v10M120 108v10M190 28v74M184 28h10M184 102h10"/></svg><span class="k">A.05</span></div>
         <div class="b"><h3>Hassas Taşlanmış Pim, Burç ve Miller</h3><p>İndüksiyonla sertleştirilmiş çelik miller, ağır yük mafsal pimleri ve dar toleranslı burçların silindirik taşlama ile işlenmesi.</p><span class="tag">Yüzey kalitesi</span></div>
-      </article>
-      <article class="cap rv" style="--d:.16s">
-        <div class="m bp">
-          <svg viewBox="0 0 220 130"><path d="M30 30h70v70H30z"/><circle cx="65" cy="65" r="20"/><circle cx="42" cy="42" r="4"/><circle cx="88" cy="42" r="4"/><circle cx="42" cy="88" r="4"/><circle cx="88" cy="88" r="4"/><path d="M130 30h18v24h30v22h-30v24h-18z"/><path class="c" d="M20 65h90M65 20v90M122 65h66"/><path class="d" d="M30 114h70M30 108v10M100 108v10"/></svg>
-          <span class="k">A.06</span>
-        </div>
+      </article><article class="cap rv" style="--d:.16s">
+        <div class="m bp"><svg viewBox="0 0 220 130"><path d="M30 30h70v70H30z"/><circle cx="65" cy="65" r="20"/><circle cx="42" cy="42" r="4"/><circle cx="88" cy="42" r="4"/><circle cx="42" cy="88" r="4"/><circle cx="88" cy="88" r="4"/><path d="M130 30h18v24h30v22h-30v24h-18z"/><path class="c" d="M20 65h90M65 20v90M122 65h66"/><path class="d" d="M30 114h70M30 108v10M100 108v10"/></svg><span class="k">A.06</span></div>
         <div class="b"><h3>Endüstriyel Yedek Parça İmalatı</h3><p>Dolum makinaları, tekstil, cam işleme ve ağır sanayi tesisleri için teknik resme veya numuneye göre seri ve özel yedek parça.</p><span class="tag">Hızlı teslimat</span></div>
       </article>
     </div>
@@ -355,33 +338,28 @@
         <h2>Mühendisliğimizin vitrini: <span>hiperbarik oksijen kabinleri.</span></h2>
       </div>
       <div class="rv" style="--d:.1s">
-        <p class="lead">Ensoma Tech'in tasarım, basınç mukavemet analizi ve otomasyon kabiliyetiyle hayata geçirilen HBOT Chamber Tech; kliniklerden spor performans merkezlerine ve özel konutlara uzanan altı modelden oluşur.</p>
+        <p class="lead">Ensoma Tech&#x27;in tasarım, basınç mukavemet analizi ve otomasyon kabiliyetiyle hayata geçirilen HBOT Chamber Tech; kliniklerden spor performans merkezlerine ve özel konutlara uzanan altı modelden oluşur.</p>
         <div class="sys"><span>CityOS™ — Android arayüz</span><span>CityConnect™ — uzaktan izleme</span><span>CityGuard™ — çok kademeli güvenlik</span></div>
       </div>
     </div>
 
     <div class="models">
-      <a class="model rv" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      <a class="model rv" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/oslo.webp" alt="HBOT Oslo kabini" width="900" height="674" loading="lazy">
         <span class="t"><b>OSLO</b><span class="s">1 kişi · yatay · 1.3–1.5 ATA</span><p>Medikal ortopedik yataklı, CitySilent ultra sessiz (&lt;60 dB) yatay kabin.</p></span>
-      </a>
-      <a class="model rv" style="--d:.08s" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      </a><a class="model rv" style="--d:.08s" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/dubai.webp" alt="HBOT Dubai kabini" width="900" height="600" loading="lazy">
         <span class="t"><b>DUBAI</b><span class="s">1 kişi · oturma · 1.3–1.5 ATA</span><p>Ev, klinik ve ofis için tasarlanmış kompakt, çift dokunmatik ekranlı dikey kabin.</p></span>
-      </a>
-      <a class="model rv" style="--d:.16s" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      </a><a class="model rv" style="--d:.16s" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/tokyo.webp" alt="HBOT Tokyo kabini" width="900" height="600" loading="lazy">
         <span class="t"><b>TOKYO</b><span class="s">2 kişi · çift koltuk · 1.3–1.5 ATA</span><p>Eşler veya hasta-refakatçi kullanımı için çift oturma düzeni ve panoramik pencereler.</p></span>
-      </a>
-      <a class="model rv" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      </a><a class="model rv" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/tokyo.webp" alt="HBOT Tokyo Plus kabini" width="900" height="600" loading="lazy">
         <span class="t"><b>TOKYO PLUS</b><span class="s">2–4 kişi · kurumsal · 2.0–3.0 ATA</span><p>Klinikler ve profesyonel spor kulüpleri için yüksek çalışma basıncına uygun, yapılandırılabilir model.</p></span>
-      </a>
-      <a class="model rv" style="--d:.08s" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      </a><a class="model rv" style="--d:.08s" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/milano.webp" alt="HBOT Milano kabini" width="900" height="720" loading="lazy">
         <span class="t"><b>MILANO</b><span class="s">4 kişi · VIP küp · 2.0–6.0 ATA</span><p>Ferah küp formu, kapitone deri iç mekân, LED aydınlatma ve dört kişilik lounge konforu.</p></span>
-      </a>
-      <a class="model rv" style="--d:.16s" href="https://hbotchambertech.com" target="_blank" rel="noopener">
+      </a><a class="model rv" style="--d:.16s" href="https://hbotchambertech.com/" target="_blank" rel="noopener">
         <img src="assets/i/geneva.webp" alt="HBOT Geneva kabini" width="900" height="600" loading="lazy">
         <span class="t"><b>GENEVA</b><span class="s">6–12 kişi · hastane sınıfı · 3.0–6.0 ATA</span><p>Sağlık kuruluşları için sedye girişine uygun, modüler genişlemeye hazır büyük kapasiteli sistem.</p></span>
       </a>
@@ -389,12 +367,12 @@
 
     <div class="hbot-foot rv">
       <p>Model yapılandırması, renk seçenekleri ve teknik özellikler için markanın kendi sitesini ziyaret edin.</p>
-      <a class="btn btn-w" href="https://hbotchambertech.com" target="_blank" rel="noopener">hbotchambertech.com <svg><use href="#arr"/></svg></a>
+      <a class="btn btn-w" href="https://hbotchambertech.com/" target="_blank" rel="noopener">hbotchambertech.com <svg><use href="#arr"/></svg></a>
     </div>
   </div>
 </section>
 
-<!-- İLETİŞİM -->
+<!-- CONTACT -->
 <section class="sec dark" id="iletisim">
   <div class="wrap contact">
     <div class="rv">
@@ -403,16 +381,16 @@
       <p class="lead">Teknik resminizi, 3D modelinizi ya da numune fotoğrafını gönderin; mühendislik ekibimiz inceleyip size dönsün.</p>
       <ul class="cinfo">
         <li><b>Adres</b><span>Aydıntepe Mah. Hudut Sok. No:1/4<br>Tuzla / İstanbul</span></li>
-        <li><b>Telefon</b><span><a href="tel:+905333058672">0533 305 86 72</a></span></li>
-        <li><b>WhatsApp</b><span><a href="https://wa.me/905333058672?text=Merhaba%2C%20Ensoma%20Tech%20sitesinden%20yaz%C4%B1yorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a></span></li>
+        <li><b>Telefon</b><span><a href="tel:+905333058672">+90 533 305 86 72</a></span></li>
+        <li><b>WhatsApp</b><span><a href="https://wa.me/905333058672?text=Merhaba,%20Ensoma%20Tech%20sitesinden%20yazıyorum." target="_blank" rel="noopener">WhatsApp&#x27;tan yazın</a></span></li>
         <li><b>E-posta</b><span><a href="mailto:info@ensomatech.com">info@ensomatech.com</a></span></li>
-        <li><b>Marka</b><span><a href="https://hbotchambertech.com" target="_blank" rel="noopener">hbotchambertech.com</a></span></li>
+        <li><b>Marka</b><span><a href="https://hbotchambertech.com/" target="_blank" rel="noopener">hbotchambertech.com</a></span></li>
       </ul>
     </div>
 
     <form id="teklif" class="rv" style="--d:.1s" novalidate>
       <h3>Proje ve teklif talebi</h3>
-      <p class="note" id="formNote">Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp'a ekleyebilirsiniz.</p>
+      <p class="note" id="formNote">Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp&#x27;a ekleyebilirsiniz.</p>
       <div class="hp" aria-hidden="true"><label>Web siteniz<input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
       <div class="f2">
         <label><span>Adınız soyadınız *</span><input name="ad" type="text" required autocomplete="name" placeholder="Ad Soyad"></label>
@@ -449,7 +427,7 @@
       </div>
       <div>
         <h4>Menü</h4>
-        <ul><li><a href="#kurumsal">Kurumsal</a></li><li><a href="#muhendislik">Mühendislik</a></li><li><a href="#talasli-imalat">Talaşlı İmalat</a></li><li><a href="#markamiz-hbot">HBOT Chamber Tech</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+        <ul><li><a href="#kurumsal">Kurumsal</a></li><li><a href="#muhendislik">Mühendislik</a></li><li><a href="#talasli-imalat">Talaşlı İmalat</a></li><li><a href="#markamiz-hbot">HBOT Chamber Tech</a></li><li><a href="#iletisim">Teklif Alın</a></li></ul>
       </div>
       <div>
         <h4>İmalat kalemleri</h4>
@@ -457,7 +435,7 @@
       </div>
       <div>
         <h4>İletişim</h4>
-        <ul><li>Aydıntepe Mah. Hudut Sok. No:1/4<br>Tuzla / İstanbul</li><li><a href="tel:+905333058672">0533 305 86 72</a></li><li><a href="mailto:info@ensomatech.com">info@ensomatech.com</a></li></ul>
+        <ul><li>Aydıntepe Mah. Hudut Sok. No:1/4<br>Tuzla / İstanbul</li><li><a href="tel:+905333058672">+90 533 305 86 72</a></li><li><a href="mailto:info@ensomatech.com">info@ensomatech.com</a></li></ul>
       </div>
     </div>
     <div class="ftr-b">
@@ -467,9 +445,10 @@
   </div>
 </footer>
 
-<a class="wa" href="https://wa.me/905333058672?text=Merhaba%2C%20Ensoma%20Tech%20sitesinden%20yaz%C4%B1yorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.82 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24ZM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.14.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.11-.11.27-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.11-.56-1.35-.77-1.84-.2-.48-.4-.42-.56-.43-.14 0-.3-.01-.47-.01Z"/></svg><span>WhatsApp</span></a>
+<a class="wa" href="https://wa.me/905333058672?text=Merhaba,%20Ensoma%20Tech%20sitesinden%20yazıyorum." target="_blank" rel="noopener" aria-label="WhatsApp&#x27;tan yazın"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 1.67c2.2 0 4.27.86 5.82 2.42a8.2 8.2 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.19 8.19 0 0 1-1.26-4.38c.01-4.54 3.7-8.24 8.25-8.24ZM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.14.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.11-.11.27-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.11-.56-1.35-.77-1.84-.2-.48-.4-.42-.56-.43-.14 0-.3-.01-.47-.01Z"/></svg><span>WhatsApp</span></a>
 <script>
 (function(){
+  var C={"send": "Talebi gönder", "sending": "Gönderiliyor…", "sent": "Talebiniz bize ulaştı. Mühendislik ekibimiz inceleyip size dönecek.", "subj": "Teklif talebi — ", "labels": ["Ad Soyad", "Firma", "E-posta", "Telefon", "İlgilenilen alan"], "fb": "E-posta uygulamanızda ileti hazırlandı. Açılmadıysa talebinizi doğrudan info@ensomatech.com adresine gönderebilirsiniz."};
   var hdr=document.getElementById('hdr'),burger=document.getElementById('burger'),nav=document.getElementById('nav');
   function onScroll(){hdr.classList.toggle('solid',window.scrollY>24)}
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});
@@ -479,24 +458,20 @@
   nav.addEventListener('click',function(e){if(e.target.closest('a'))closeNav()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNav()});
 
-  // görünürken beliren bloklar
   var rv=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
     rv.forEach(function(el){io.observe(el)});
   }else rv.forEach(function(el){el.classList.add('in')});
 
-  // menüde bulunulan bölümü işaretle
   var links=[].slice.call(nav.querySelectorAll('a[href^="#"]:not(.btn)'));
   if('IntersectionObserver' in window){
     var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})})},{rootMargin:'-45% 0px -50% 0px'});
     links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s)so.observe(s)});
   }
 
-  // hizmet satırı tıklanınca formda ilgili alanı seç
   document.querySelectorAll('[data-konu]').forEach(function(a){a.addEventListener('click',function(){var s=document.getElementById('konu');[].forEach.call(s.options,function(o){if(o.text===a.dataset.konu)s.value=o.value})})});
 
-  // kaydırmalı kart şeritleri: altına konum noktaları
   document.querySelectorAll('.caps,.models').forEach(function(sc){
     var d=document.createElement('div');d.className='dots';d.setAttribute('aria-hidden','true');
     var k=[].slice.call(sc.children),pts=k.map(function(){var i=document.createElement('i');d.appendChild(i);return i});
@@ -505,16 +480,15 @@
     upd();sc.addEventListener('scroll',upd,{passive:true});
   });
 
-  // form: FORM_UC doluysa talebi doğrudan gönderir; boşsa ya da hata olursa e-posta iletisine dönüştürür
   var FORM_UC='https://script.google.com/macros/s/AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec';
   var form=document.getElementById('teklif'),msg=document.getElementById('formMsg'),t0=Date.now(),busy=false;
   var btn=document.getElementById('formBtn');
-  if(FORM_UC){btn.textContent='Talebi gönder';document.getElementById('formNote').textContent='Talebiniz doğrudan mühendislik ekibimize ulaşır. Teknik resim ve dosyalarınızı size döneceğimiz e-postaya ya da WhatsApp\'a ekleyebilirsiniz.'}
   function say(m){msg.hidden=false;msg.textContent=m}
   function posta(f){
-    var body='Ad Soyad: '+f.ad.value+'\nFirma: '+(f.firma.value||'-')+'\nE-posta: '+f.eposta.value+'\nTelefon: '+(f.tel.value||'-')+'\nİlgilenilen alan: '+f.konu.value+'\n\n'+f.mesaj.value;
-    window.location.href='mailto:info@ensomatech.com?subject='+encodeURIComponent('Teklif talebi — '+f.konu.value)+'&body='+encodeURIComponent(body);
-    say('E-posta uygulamanızda ileti hazırlandı. Açılmadıysa talebinizi doğrudan info@ensomatech.com adresine gönderebilirsiniz.');
+    var L=C.labels;
+    var body=L[0]+': '+f.ad.value+'\n'+L[1]+': '+(f.firma.value||'-')+'\n'+L[2]+': '+f.eposta.value+'\n'+L[3]+': '+(f.tel.value||'-')+'\n'+L[4]+': '+f.konu.value+'\n\n'+f.mesaj.value;
+    window.location.href='mailto:info@ensomatech.com?subject='+encodeURIComponent(C.subj+f.konu.value)+'&body='+encodeURIComponent(body);
+    say(C.fb);
   }
   form.addEventListener('submit',function(e){
     e.preventDefault();
@@ -522,13 +496,13 @@
     if(!form.checkValidity()){form.reportValidity();return}
     var f=form.elements;
     if(!FORM_UC){posta(f);return}
-    busy=true;btn.textContent='Gönderiliyor…';
+    busy=true;btn.textContent=C.sending;
     fetch(FORM_UC,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ad:f.ad.value,firma:f.firma.value,eposta:f.eposta.value,tel:f.tel.value,konu:f.konu.value,mesaj:f.mesaj.value,website:f.website.value,sure:Math.round((Date.now()-t0)/1000),sayfa:location.href})})
       .then(function(r){return r.json()}).then(function(j){
         if(!j||!j.ok)throw new Error('ret');
-        form.reset();t0=Date.now();say('Talebiniz bize ulaştı. Mühendislik ekibimiz inceleyip size dönecek.');
+        form.reset();t0=Date.now();say(C.sent);
       }).catch(function(){posta(f)})
-      .then(function(){busy=false;btn.textContent='Talebi gönder'});
+      .then(function(){busy=false;btn.textContent=C.send});
   });
 })();
 </script>
