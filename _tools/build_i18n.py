@@ -12,7 +12,7 @@ FORM_UC = (
     "https://script.google.com/macros/s/"
     "AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec"
 )
-CSS_VER = "1220f"
+CSS_VER = "1220i"
 
 LANG_ORDER = ["tr", "en", "de", "ru", "ar"]
 
@@ -32,7 +32,7 @@ GATE = {
     "tr": {"aria": "Bölüm seçimi", "q": "Hangi bölüme gitmek istersiniz?", "sw": "Yazılım", "sw_d": "Opselix, Kervan ve Yeni Şehir: iş yazılımı ve oyunlarımız.", "ind": "Endüstri", "ind_d": "Mühendislik, hassas talaşlı imalat ve HBOT Chamber Tech.", "go": "Gir"},
     "en": {"aria": "Choose a division", "q": "Which division are you looking for?", "sw": "Software", "sw_d": "Opselix, Kervan and Yeni Şehir: our business software and games.", "ind": "Industry", "ind_d": "Engineering, precision machining and HBOT Chamber Tech.", "go": "Enter"},
     "de": {"aria": "Bereich wählen", "q": "Welchen Bereich suchen Sie?", "sw": "Software", "sw_d": "Opselix, Kervan und Yeni Şehir: unsere Unternehmenssoftware und Spiele.", "ind": "Industrie", "ind_d": "Engineering, Präzisionszerspanung und HBOT Chamber Tech.", "go": "Öffnen"},
-    "ru": {"aria": "Выбор направления", "q": "Какое направление вас интересует?", "sw": "Программное обеспечение", "sw_d": "Opselix, Kervan и Yeni Şehir: наше бизнес-ПО и игры.", "ind": "Промышленность", "ind_d": "Инжиниринг, точная мехобработка и HBOT Chamber Tech.", "go": "Перейти"},
+    "ru": {"aria": "Выбор направления", "q": "Какое направление вас интересует?", "sw": "Программное обеспечение", "nav": "ПО", "sw_d": "Opselix, Kervan и Yeni Şehir: наше бизнес-ПО и игры.", "ind": "Промышленность", "ind_d": "Инжиниринг, точная мехобработка и HBOT Chamber Tech.", "go": "Перейти"},
     "ar": {"aria": "اختيار القسم", "q": "أي قسم تبحث عنه؟", "sw": "البرمجيات", "sw_d": "Opselix و Kervan و Yeni Şehir: برمجيات الأعمال والألعاب.", "ind": "الصناعة", "ind_d": "الهندسة والتشغيل الدقيق و HBOT Chamber Tech.", "go": "دخول"},
 }
 
@@ -969,7 +969,7 @@ def render_page(lang: str) -> str:
       <a href="#muhendislik">{html.escape(c["nav"][1])}</a>
       <a href="#talasli-imalat">{html.escape(c["nav"][2])}</a>
       <a href="#markamiz-hbot">{html.escape(c["nav"][3])}</a>
-      <a href="{sw_href}" class="nav-yz">{html.escape(g["sw"])}</a>
+      <a href="{sw_href}" class="nav-yz">{html.escape(g.get("nav", g["sw"]))}</a>
       <a href="#iletisim" class="btn btn-p">{html.escape(c["nav"][4])}</a>
       {lang_switcher}
     </nav>

@@ -499,3 +499,26 @@ html[dir="rtl"] .hp{left:auto;right:-9999px}
   body{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
   .kapi-k b{font-size:clamp(26px,9vw,40px);max-width:100%}
 }
+/* üst menü: logo sıkışmasın; 1240 pikselin altında açılır menü */
+.hdr .brand{flex:none}
+@media (min-width:861px) and (max-width:1240px){
+  .burger{display:block}
+  .nav{position:fixed;inset:76px 0 auto 0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 28px;border-bottom:1px solid var(--line-d);transform:translateY(-12px);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+  .nav.open{opacity:1;transform:none;pointer-events:auto}
+  .nav a:not(.btn){padding:16px 0;border-bottom:1px solid var(--line-d);font-size:18px}
+  .nav a:not(.btn)::after{display:none}
+  .nav .btn{margin-top:20px;justify-content:center;padding:16px}
+  .lang{margin:16px 0 0;padding-top:14px;border-top:1px solid var(--line-d);justify-content:center;gap:8px;flex-wrap:wrap}
+  .lang a{padding:8px 12px;font-size:13px;border:1px solid var(--line-d);border-bottom-width:2px}
+  .lang a[aria-current="page"]{border-color:var(--orange);background:rgba(244,123,32,.12)}
+  .hdr:has(.nav.open){background:var(--ink)}
+}
+@media (min-width:1241px){
+  .nav{gap:16px}
+  .nav a{font-size:14.5px}
+  .nav .btn{padding:10px 14px;font-size:14px}
+  .lang a{padding:5px 5px}
+  .hdr .brand small{display:none}
+}
+/* Rusça giriş başlıkları uzun: panele sığsın */
+html[lang="ru"] .kapi-k b{font-size:clamp(26px,3.8vw,64px);max-width:100%}
