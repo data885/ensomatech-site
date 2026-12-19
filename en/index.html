@@ -27,8 +27,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css?v=1213">
-<script>document.documentElement.classList.remove('no-js')</script>
+<link rel="stylesheet" href="../assets/css/style.css?v=1220e">
+<script>(function(d){d.classList.remove('no-js');var h=location.hash,s=0;try{s=sessionStorage.getItem('ens-kapi')}catch(e){}if(h!=='#kapi'&&(s||h.length>1))d.classList.add('kapi-yok');else d.classList.add('kapi-acik')})(document.documentElement)</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Ensoma Tech","url":"https://ensomatech.com/en/","logo":"https://ensomatech.com/assets/i/mark.png","slogan":"Engineering • Software • Machinery","description":"Mechanical design, reverse engineering, automation software, and precision CNC machining.","email":"info@ensomatech.com","telephone":"+905333058672","address":{"@type":"PostalAddress","streetAddress":"Aydıntepe Mah. Hudut Sok. No:1/4","addressLocality":"Tuzla","addressRegion":"İstanbul","addressCountry":"TR"},"brand":{"@type":"Brand","name":"HBOT Chamber Tech","url":"https://hbotchambertech.com"}}
 </script>
@@ -39,6 +39,8 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="arr" viewBox="0 0 18 18"><path d="M2 9h13M10 4l5 5-5 5"/></symbol>
 </svg>
+
+<div class="kapi" id="kapi" role="dialog" aria-modal="true" aria-label="Choose a division"><div class="kapi-ust"><span class="brand"><img src="../assets/i/mark.png" alt="" width="190" height="240"><span><b>ENSOMA <i>TECH</i></b><small>ENGINEERING • SOFTWARE • MACHINERY</small></span></span><p>Which division are you looking for?</p></div><div class="kapi-iki"><a class="kapi-k kapi-yz" href="../en/software/"><span class="kapi-no">01 · SOFTWARE</span><b>Software</b><span class="kapi-d">Opselix, Kervan and Yeni Şehir: our business software and games.</span><span class="kapi-git">Enter <svg><use href="#arr"/></svg></span></a><a class="kapi-k kapi-en" href="#ust" id="kapiEn"><span class="kapi-no">02 · ENGINEERING · MACHINERY</span><b>Industry</b><span class="kapi-d">Engineering, precision machining and HBOT Chamber Tech.</span><span class="kapi-git">Enter <svg><use href="#arr"/></svg></span></a></div><div class="kapi-alt"><a href="../" lang="tr" hreflang="tr">TR</a><a href="../en/" lang="en" hreflang="en" aria-current="page">EN</a><a href="../de/" lang="de" hreflang="de">DE</a><a href="../ru/" lang="ru" hreflang="ru">RU</a><a href="../ar/" lang="ar" hreflang="ar">AR</a></div></div>
 
 <header class="hdr" id="hdr">
   <div class="wrap">
@@ -52,6 +54,7 @@
       <a href="#muhendislik">Engineering</a>
       <a href="#talasli-imalat">CNC Machining</a>
       <a href="#markamiz-hbot">HBOT Chamber Tech</a>
+      <a href="../en/software/" class="nav-yz">Software</a>
       <a href="#iletisim" class="btn btn-p">Request Quote</a>
       <div class="lang" role="group" aria-label="Language switcher"><a href="../" lang="tr" hreflang="tr">TR</a><a href="../en/" lang="en" hreflang="en" aria-current="page">EN</a><a href="../de/" lang="de" hreflang="de">DE</a><a href="../ru/" lang="ru" hreflang="ru">RU</a><a href="../ar/" lang="ar" hreflang="ar">AR</a></div>
     </nav>
@@ -449,6 +452,14 @@
 <script>
 (function(){
   var C={"send": "Send inquiry", "sending": "Sending…", "sent": "Your inquiry has been received. Our engineering team will review it and reply shortly.", "subj": "Quotation request — ", "labels": ["Full name", "Company", "Email", "Phone", "Area of interest"], "fb": "A draft has been prepared in your email app. If it did not open, please email info@ensomatech.com directly."};
+  var kapi=document.getElementById('kapi'),root=document.documentElement;
+  document.getElementById('kapiEn').addEventListener('click',function(e){
+    e.preventDefault();try{sessionStorage.setItem('ens-kapi','1')}catch(x){}
+    kapi.classList.add('git');setTimeout(function(){root.classList.remove('kapi-acik');root.classList.add('kapi-yok')},420);
+    if(location.hash==='#kapi')history.replaceState(null,'',location.pathname);
+  });
+  window.addEventListener('pageshow',function(e){if(e.persisted&&location.hash!=='#kapi'){var s=0;try{s=sessionStorage.getItem('ens-kapi')}catch(x){}if(s){root.classList.remove('kapi-acik');root.classList.add('kapi-yok')}}});
+
   var hdr=document.getElementById('hdr'),burger=document.getElementById('burger'),nav=document.getElementById('nav');
   function onScroll(){hdr.classList.toggle('solid',window.scrollY>24)}
   onScroll();window.addEventListener('scroll',onScroll,{passive:true});

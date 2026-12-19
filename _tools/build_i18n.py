@@ -12,7 +12,7 @@ FORM_UC = (
     "https://script.google.com/macros/s/"
     "AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec"
 )
-CSS_VER = "1213"
+CSS_VER = "1220e"
 
 LANG_ORDER = ["tr", "en", "de", "ru", "ar"]
 
@@ -22,6 +22,18 @@ LANG_META = {
     "de": {"code": "DE", "name": "Deutsch", "path": "de/", "hreflang": "de", "og_locale": "de_DE", "dir": "ltr"},
     "ru": {"code": "RU", "name": "Русский", "path": "ru/", "hreflang": "ru", "og_locale": "ru_RU", "dir": "ltr"},
     "ar": {"code": "AR", "name": "العربية", "path": "ar/", "hreflang": "ar", "og_locale": "ar_SA", "dir": "rtl"},
+}
+
+
+# Giriş kapısı: siteye girişte Yazılım / Endüstri seçimi. Yazılım sayfalarını build_yazilim.py üretir.
+SW_PATH = {"tr": "yazilim/", "en": "en/software/", "de": "de/software/", "ru": "ru/software/", "ar": "ar/software/"}
+
+GATE = {
+    "tr": {"aria": "Bölüm seçimi", "q": "Hangi bölüme gitmek istersiniz?", "sw": "Yazılım", "sw_d": "Opselix, Kervan ve Yeni Şehir: iş yazılımı ve oyunlarımız.", "ind": "Endüstri", "ind_d": "Mühendislik, hassas talaşlı imalat ve HBOT Chamber Tech.", "go": "Gir"},
+    "en": {"aria": "Choose a division", "q": "Which division are you looking for?", "sw": "Software", "sw_d": "Opselix, Kervan and Yeni Şehir: our business software and games.", "ind": "Industry", "ind_d": "Engineering, precision machining and HBOT Chamber Tech.", "go": "Enter"},
+    "de": {"aria": "Bereich wählen", "q": "Welchen Bereich suchen Sie?", "sw": "Software", "sw_d": "Opselix, Kervan und Yeni Şehir: unsere Unternehmenssoftware und Spiele.", "ind": "Industrie", "ind_d": "Engineering, Präzisionszerspanung und HBOT Chamber Tech.", "go": "Öffnen"},
+    "ru": {"aria": "Выбор направления", "q": "Какое направление вас интересует?", "sw": "Программное обеспечение", "sw_d": "Opselix, Kervan и Yeni Şehir: наше бизнес-ПО и игры.", "ind": "Промышленность", "ind_d": "Инжиниринг, точная мехобработка и HBOT Chamber Tech.", "go": "Перейти"},
+    "ar": {"aria": "اختيار القسم", "q": "أي قسم تبحث عنه؟", "sw": "البرمجيات", "sw_d": "Opselix و Kervan و Yeni Şehir: برمجيات الأعمال والألعاب.", "ind": "الصناعة", "ind_d": "الهندسة والتشغيل الدقيق و HBOT Chamber Tech.", "go": "دخول"},
 }
 
 CONTENT: dict[str, dict] = {
@@ -770,6 +782,21 @@ def render_page(lang: str) -> str:
         lang_links.append(
             f'<a href="{target}" lang="{l}" hreflang="{l}"{cur}>{LANG_META[l]["code"]}</a>'
         )
+    g = GATE[lang]
+    sw_href = prefix + SW_PATH[lang]
+    gate_html = (
+        f'<div class="kapi" id="kapi" role="dialog" aria-modal="true" aria-label="{html.escape(g["aria"])}">'
+        f'<div class="kapi-ust"><span class="brand"><img src="{prefix}assets/i/mark.png" alt="" width="190" height="240">'
+        f'<span><b>ENSOMA <i>TECH</i></b><small>ENGINEERING • SOFTWARE • MACHINERY</small></span></span>'
+        f'<p>{html.escape(g["q"])}</p></div>'
+        f'<div class="kapi-iki">'
+        f'<a class="kapi-k kapi-yz" href="{sw_href}"><span class="kapi-no">01 · SOFTWARE</span><b>{html.escape(g["sw"])}</b>'
+        f'<span class="kapi-d">{html.escape(g["sw_d"])}</span><span class="kapi-git">{html.escape(g["go"])} <svg><use href="#arr"/></svg></span></a>'
+        f'<a class="kapi-k kapi-en" href="#ust" id="kapiEn"><span class="kapi-no">02 · ENGINEERING · MACHINERY</span><b>{html.escape(g["ind"])}</b>'
+        f'<span class="kapi-d">{html.escape(g["ind_d"])}</span><span class="kapi-git">{html.escape(g["go"])} <svg><use href="#arr"/></svg></span></a>'
+        f'</div><div class="kapi-alt">{"".join(lang_links)}</div></div>'
+    )
+
     lang_switcher = f'<div class="lang" role="group" aria-label="{html.escape(c["lang_aria"])}">{"".join(lang_links)}</div>'
 
     ld_json = json.dumps(
@@ -916,7 +943,7 @@ def render_page(lang: str) -> str:
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="{fonts}" rel="stylesheet">
 <link rel="stylesheet" href="{prefix}assets/css/style.css?v={CSS_VER}">
-<script>document.documentElement.classList.remove('no-js')</script>
+<script>(function(d){{d.classList.remove('no-js');var h=location.hash,s=0;try{{s=sessionStorage.getItem('ens-kapi')}}catch(e){{}}if(h!=='#kapi'&&(s||h.length>1))d.classList.add('kapi-yok');else d.classList.add('kapi-acik')}})(document.documentElement)</script>
 <script type="application/ld+json">
 {ld_json}
 </script>
@@ -927,6 +954,8 @@ def render_page(lang: str) -> str:
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="arr" viewBox="0 0 18 18"><path d="M2 9h13M10 4l5 5-5 5"/></symbol>
 </svg>
+
+{gate_html}
 
 <header class="hdr" id="hdr">
   <div class="wrap">
@@ -940,6 +969,7 @@ def render_page(lang: str) -> str:
       <a href="#muhendislik">{html.escape(c["nav"][1])}</a>
       <a href="#talasli-imalat">{html.escape(c["nav"][2])}</a>
       <a href="#markamiz-hbot">{html.escape(c["nav"][3])}</a>
+      <a href="{sw_href}" class="nav-yz">{html.escape(g["sw"])}</a>
       <a href="#iletisim" class="btn btn-p">{html.escape(c["nav"][4])}</a>
       {lang_switcher}
     </nav>
@@ -1227,6 +1257,14 @@ def render_page(lang: str) -> str:
 <script>
 (function(){{
   var C={js_cfg};
+  var kapi=document.getElementById('kapi'),root=document.documentElement;
+  document.getElementById('kapiEn').addEventListener('click',function(e){{
+    e.preventDefault();try{{sessionStorage.setItem('ens-kapi','1')}}catch(x){{}}
+    kapi.classList.add('git');setTimeout(function(){{root.classList.remove('kapi-acik');root.classList.add('kapi-yok')}},420);
+    if(location.hash==='#kapi')history.replaceState(null,'',location.pathname);
+  }});
+  window.addEventListener('pageshow',function(e){{if(e.persisted&&location.hash!=='#kapi'){{var s=0;try{{s=sessionStorage.getItem('ens-kapi')}}catch(x){{}}if(s){{root.classList.remove('kapi-acik');root.classList.add('kapi-yok')}}}}}});
+
   var hdr=document.getElementById('hdr'),burger=document.getElementById('burger'),nav=document.getElementById('nav');
   function onScroll(){{hdr.classList.toggle('solid',window.scrollY>24)}}
   onScroll();window.addEventListener('scroll',onScroll,{{passive:true}});
@@ -1296,7 +1334,10 @@ def main() -> None:
         (out_dir / "index.html").write_text(render_page(lang), encoding="utf-8")
 
     urls = "\n".join(
-        f"  <url><loc>{BASE_URL}/{LANG_META[l]['path']}</loc><lastmod>2026-12-13</lastmod></url>"
+        f"  <url><loc>{BASE_URL}/{LANG_META[l]['path']}</loc><lastmod>2026-12-20</lastmod></url>"
+        for l in LANG_ORDER
+    ) + "\n" + "\n".join(
+        f"  <url><loc>{BASE_URL}/{SW_PATH[l]}</loc><lastmod>2026-12-20</lastmod></url>"
         for l in LANG_ORDER
     )
     (ROOT / "sitemap.xml").write_text(

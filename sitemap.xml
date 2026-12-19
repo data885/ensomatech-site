@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ensomatech.com/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://ensomatech.com/en/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://ensomatech.com/de/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://ensomatech.com/ru/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://ensomatech.com/ar/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://ensomatech.com/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/en/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/de/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/ru/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/ar/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/yazilim/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/en/software/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/de/software/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/ru/software/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://ensomatech.com/ar/software/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
