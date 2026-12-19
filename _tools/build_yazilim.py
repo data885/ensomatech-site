@@ -27,7 +27,7 @@ T = {
             {"sub": "Çok şirketli yapılar için iş yönetim yazılımı",
              "p": "Bugün hangi müşteriye dönmeniz gerekiyor? Opselix ile teklifin sorumlusunu, takip tarihini ve sonraki adımı iPhone’da görün. Örnek verilerle kayıt olmadan deneyin.",
              "f": [("Tek veri omurgası", "CRM'den finansa 24 modül aynı kayıtlar üzerinde çalışır."), ("Çok şirket, tek pano", "Grup şirketleri ayrı tutulur, yönetici hepsini birlikte görür."), ("Web ve iPhone", "Tarayıcıdan ve App Store'daki iPhone uygulamasından kullanılır.")],
-             "alt": "Opselix pano ekranı", "b": ["Satış takibini deneyin", "App Store’dan indirin"]},
+             "alt": "Opselix pano ekranı", "b": ["Sektör örneklerini görün", "App Store’dan indirin"]},
             {"sub": "İpek Yolu bulmacası",
              "p": "Kervan, blok bulmacayı bir yolculuk hikâyesiyle birleştirir. Oyuncu her bölümde tezgâhtaki siparişleri tamamlar, kazandığı yıldızlarla İstanbul'dan Semerkant'a uzanan yol üzerindeki hanları, çarşıları ve köprüleri onarır.",
              "f": [("6 durak", "İstanbul, Bursa, Konya, Kızılırmak, Buhara ve Semerkant; her durağın kendi yapısı ve hikâyesi var."), ("120 bölüm", "Kolaydan çok zora kademeli bölümler, günlük kervan ve özel etkinlikler."), ("Onarım sahneleri", "Her yapı adım adım, ustaların elinde yeniden ayağa kalkar.")],
@@ -54,7 +54,7 @@ T = {
             {"sub": "Business management software for multi-company groups",
              "p": "Opselix brings sales, inventory, production and finance into a single database. Quote, order, invoice and collection are steps of the same record, and management follows every company from one dashboard.",
              "f": [("One data backbone", "24 modules, from CRM to finance, work on the same records."), ("Many companies, one dashboard", "Group companies stay separate; management sees them together."), ("Web and iPhone", "Runs in the browser and in the iPhone app on the App Store.")],
-             "alt": "Opselix dashboard screen", "b": ["Visit opselix.com", "View on the App Store"]},
+             "alt": "Opselix dashboard screen", "b": ["Explore industry examples", "View on the App Store"]},
             {"sub": "A Silk Road puzzle",
              "p": "Kervan combines block puzzles with the story of a journey. In each level the player fills the orders on the counter and uses the stars earned to restore the inns, bazaars and bridges along the road from Istanbul to Samarkand.",
              "f": [("6 stops", "Istanbul, Bursa, Konya, Kızılırmak, Bukhara and Samarkand, each with its own building and story."), ("120 levels", "Levels graded from easy to very hard, a daily caravan and special events."), ("Restoration scenes", "Each building rises again step by step in the hands of its craftsmen.")],
@@ -76,12 +76,12 @@ T = {
         "lead": "Unser Softwarebereich entwickelt drei Produkte: Opselix, das die tägliche Arbeit eines Unternehmens auf einem Bildschirm bündelt, und unsere Mobile Games Kervan und Yeni Şehir.",
         "ind": "Industrie", "contact": "Kontakt", "menu": "Menü", "nav": "Software-Navigation", "lang": "Sprache", "home": "Startauswahl", "skip": "Zum Inhalt",
         "tags": ["Unternehmenssoftware", "Mobile Game", "Mobile Game"],
-        "rozet": ["Im App Store", "In Vorbereitung", "In Entwicklung"],
+        "rozet": ["Webdemo", "In Vorbereitung", "In Entwicklung"],
         "p": [
             {"sub": "Unternehmenssoftware für Gruppen mit mehreren Gesellschaften",
              "p": "Opselix führt Vertrieb, Lager, Fertigung und Finanzen in einer Datenbank zusammen. Angebot, Auftrag, Rechnung und Zahlungseingang sind Schritte desselben Datensatzes; die Geschäftsführung verfolgt alle Gesellschaften in einem Dashboard.",
-             "f": [("Ein Datenrückgrat", "24 Module von CRM bis Finanzen arbeiten auf denselben Datensätzen."), ("Viele Gesellschaften, ein Dashboard", "Die Gesellschaften bleiben getrennt, die Leitung sieht sie gemeinsam."), ("Web und iPhone", "Läuft im Browser und als iPhone-App aus dem App Store.")],
-             "alt": "Dashboard von Opselix", "b": ["opselix.com besuchen", "Im App Store ansehen"]},
+             "f": [("Ein Datenrückgrat", "24 Module von CRM bis Finanzen arbeiten auf denselben Datensätzen."), ("Viele Gesellschaften, ein Dashboard", "Die Gesellschaften bleiben getrennt, die Leitung sieht sie gemeinsam."), ("Webdemo", "Testen Sie die Abläufe direkt im Browser. Die Demo startet auf Türkisch.")],
+             "alt": "Dashboard von Opselix", "b": ["Beispiele ansehen", "Im App Store ansehen"]},
             {"sub": "Ein Puzzle entlang der Seidenstraße",
              "p": "Kervan verbindet Block-Puzzles mit der Geschichte einer Reise. In jedem Level erfüllt der Spieler die Bestellungen am Stand und setzt die gewonnenen Sterne ein, um Karawansereien, Basare und Brücken zwischen Istanbul und Samarkand instand zu setzen.",
              "f": [("6 Stationen", "Istanbul, Bursa, Konya, Kızılırmak, Buchara und Samarkand, jede mit eigenem Bauwerk und eigener Geschichte."), ("120 Level", "Von leicht bis sehr schwer gestaffelt, dazu tägliche Karawane und Sonderereignisse."), ("Restaurierungsszenen", "Jedes Bauwerk entsteht Schritt für Schritt unter den Händen der Handwerker neu.")],
@@ -108,7 +108,7 @@ T = {
             {"sub": "Система управления бизнесом для групп компаний",
              "p": "Opselix объединяет продажи, склад, производство и финансы в одной базе данных. Предложение, заказ, счёт и оплата — этапы одной записи, а руководство видит состояние всех компаний на одной панели.",
              "f": [("Единая основа данных", "24 модуля, от CRM до финансов, работают с одними и теми же записями."), ("Много компаний, одна панель", "Компании группы разделены, руководство видит их вместе."), ("Веб и iPhone", "Работает в браузере и в приложении для iPhone из App Store.")],
-             "alt": "Экран панели Opselix", "b": ["Перейти на opselix.com", "Открыть в App Store"]},
+             "alt": "Экран панели Opselix", "b": ["Примеры по отраслям", "Открыть в App Store"]},
             {"sub": "Головоломка Шёлкового пути",
              "p": "Kervan соединяет блочную головоломку с историей путешествия. На каждом уровне игрок выполняет заказы на прилавке и за заработанные звёзды восстанавливает караван-сараи, базары и мосты на пути из Стамбула в Самарканд.",
              "f": [("6 остановок", "Стамбул, Бурса, Конья, Кызылырмак, Бухара и Самарканд — у каждой своё здание и своя история."), ("120 уровней", "Уровни от лёгких до очень сложных, ежедневный караван и особые события."), ("Сцены восстановления", "Каждое здание шаг за шагом поднимается заново в руках мастеров.")],
@@ -135,7 +135,7 @@ T = {
             {"sub": "نظام إدارة أعمال للمجموعات متعددة الشركات",
              "p": "يجمع Opselix المبيعات والمخزون والإنتاج والمالية في قاعدة بيانات واحدة. العرض والطلب والفاتورة والتحصيل مراحل للسجل نفسه، وتتابع الإدارة حالة جميع الشركات من لوحة واحدة.",
              "f": [("عمود بيانات واحد", "24 وحدة من إدارة العملاء إلى المالية تعمل على السجلات نفسها."), ("شركات متعددة، لوحة واحدة", "تبقى شركات المجموعة منفصلة وتراها الإدارة معاً."), ("الويب و iPhone", "يعمل من المتصفح ومن تطبيق iPhone على App Store.")],
-             "alt": "شاشة لوحة Opselix", "b": ["زيارة opselix.com", "عرض على App Store"]},
+             "alt": "شاشة لوحة Opselix", "b": ["استكشف أمثلة القطاعات", "عرض على App Store"]},
             {"sub": "أحجية طريق الحرير",
              "p": "تجمع Kervan بين أحجية المكعبات وقصة رحلة. في كل مرحلة يُكمل اللاعب الطلبات على المنضدة، وبالنجوم التي يكسبها يرمّم الخانات والأسواق والجسور على الطريق من إسطنبول إلى سمرقند.",
              "f": [("6 محطات", "إسطنبول وبورصة وقونية وقيزيل إرماق وبخارى وسمرقند، ولكل محطة مبناها وقصتها."), ("120 مرحلة", "مراحل متدرجة من السهل إلى الصعب جداً، وقافلة يومية وفعاليات خاصة."), ("مشاهد الترميم", "ينهض كل مبنى من جديد خطوة بخطوة على أيدي الحرفيين.")],
@@ -184,13 +184,18 @@ def render(lang: str) -> str:
         for l in LANG_ORDER
     )
     mail = "mailto:info@ensomatech.com?subject=" + c["subj"].replace(" ", "%20")
-    product = "https://opselix.com/satis-takibi/" if lang == "tr" else "https://opselix.com/"
+    product = f"https://opselix.com/solutions/{lang}/"
     btns = [
         f'<a class="btn btn-p" href="{E(APP_STORE)}" target="_blank" rel="noopener">{E(c["p"][0]["b"][1])} <svg><use href="#arr"/></svg></a>'
         f'<a class="btn btn-g" href="{product}" target="_blank" rel="noopener">{E(c["p"][0]["b"][0])} <svg><use href="#arr"/></svg></a>',
         f'<a class="btn btn-g" href="{up}kervan/">{E(c["p"][1]["b"][0])} <svg><use href="#arr"/></svg></a>',
         f'<a class="btn btn-g" href="{mail}Yeni%20%C5%9Eehir">{E(c["p"][2]["b"][0])} <svg><use href="#arr"/></svg></a>',
     ]
+    if lang == "de":
+        btns[0] = (
+            f'<a class="btn btn-p" href="{product}">{E(c["p"][0]["b"][0])} <svg><use href="#arr"/></svg></a>'
+            '<a class="btn btn-g" href="https://crmalmita.com/" target="_blank" rel="noopener">Webdemo öffnen <svg><use href="#arr"/></svg></a>'
+        )
     cards = "".join(
         f'<a class="yz-kart rv" style="--d:{i * .08:.2f}s" href="#{u["id"]}" data-u="{u["id"]}">'
         f'<img src="{up}assets/yz/{u["simge"]}" alt="" width="160" height="160">'
