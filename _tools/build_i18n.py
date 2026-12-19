@@ -12,7 +12,7 @@ FORM_UC = (
     "https://script.google.com/macros/s/"
     "AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec"
 )
-CSS_VER = "1220e"
+CSS_VER = "1220f"
 
 LANG_ORDER = ["tr", "en", "de", "ru", "ar"]
 

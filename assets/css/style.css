@@ -494,3 +494,8 @@ html[dir="rtl"] .yz-kart b,html[dir="rtl"] .yz-alt,html[dir="rtl"] .yz-oz b{font
 html[dir="rtl"] .skip{left:auto;right:-999px}
 html[dir="rtl"] .skip:focus{left:auto;right:16px}
 html[dir="rtl"] .hp{left:auto;right:-9999px}
+/* dar ekran: uzun sözcükler (Almanca, Rusça) satırı taşırmasın */
+@media (max-width:480px){
+  body{overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}
+  .kapi-k b{font-size:clamp(26px,9vw,40px);max-width:100%}
+}
