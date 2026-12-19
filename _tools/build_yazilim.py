@@ -11,8 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_i18n import BASE_URL, CSS_VER, GATE, LANG_META, LANG_ORDER, ROOT, SW_PATH  # noqa: E402
 
-APP_TR = "https://apps.apple.com/tr/app/id6848342162"
-APP_XX = "https://apps.apple.com/app/id6848342162"
+APP_STORE = "https://apps.apple.com/app/apple-store/id6848342162?pt=129984298&ct=ensoma_web&mt=8"
 
 T = {
     "tr": {
@@ -26,9 +25,9 @@ T = {
         "rozet": ["App Store'da", "Hazırlanıyor", "Geliştiriliyor"],
         "p": [
             {"sub": "Çok şirketli yapılar için iş yönetim yazılımı",
-             "p": "Opselix; satış, stok, üretim ve finansı tek veri tabanında birleştirir. Teklif, sipariş, fatura ve tahsilat aynı kaydın devamıdır; yönetici tüm şirketlerin durumunu tek panodan izler.",
+             "p": "Bugün hangi müşteriye dönmeniz gerekiyor? Opselix ile teklifin sorumlusunu, takip tarihini ve sonraki adımı iPhone’da görün. Örnek verilerle kayıt olmadan deneyin.",
              "f": [("Tek veri omurgası", "CRM'den finansa 24 modül aynı kayıtlar üzerinde çalışır."), ("Çok şirket, tek pano", "Grup şirketleri ayrı tutulur, yönetici hepsini birlikte görür."), ("Web ve iPhone", "Tarayıcıdan ve App Store'daki iPhone uygulamasından kullanılır.")],
-             "alt": "Opselix pano ekranı", "b": ["opselix.com'u ziyaret edin", "App Store'da görüntüleyin"]},
+             "alt": "Opselix pano ekranı", "b": ["Satış takibini deneyin", "App Store’dan indirin"]},
             {"sub": "İpek Yolu bulmacası",
              "p": "Kervan, blok bulmacayı bir yolculuk hikâyesiyle birleştirir. Oyuncu her bölümde tezgâhtaki siparişleri tamamlar, kazandığı yıldızlarla İstanbul'dan Semerkant'a uzanan yol üzerindeki hanları, çarşıları ve köprüleri onarır.",
              "f": [("6 durak", "İstanbul, Bursa, Konya, Kızılırmak, Buhara ve Semerkant; her durağın kendi yapısı ve hikâyesi var."), ("120 bölüm", "Kolaydan çok zora kademeli bölümler, günlük kervan ve özel etkinlikler."), ("Onarım sahneleri", "Her yapı adım adım, ustaların elinde yeniden ayağa kalkar.")],
@@ -185,10 +184,10 @@ def render(lang: str) -> str:
         for l in LANG_ORDER
     )
     mail = "mailto:info@ensomatech.com?subject=" + c["subj"].replace(" ", "%20")
-    app = APP_TR if lang == "tr" else APP_XX
+    product = "https://opselix.com/satis-takibi/" if lang == "tr" else "https://opselix.com/"
     btns = [
-        f'<a class="btn btn-p" href="https://opselix.com" target="_blank" rel="noopener">{E(c["p"][0]["b"][0])} <svg><use href="#arr"/></svg></a>'
-        f'<a class="btn btn-g" href="{app}" target="_blank" rel="noopener">{E(c["p"][0]["b"][1])} <svg><use href="#arr"/></svg></a>',
+        f'<a class="btn btn-p" href="{E(APP_STORE)}" target="_blank" rel="noopener">{E(c["p"][0]["b"][1])} <svg><use href="#arr"/></svg></a>'
+        f'<a class="btn btn-g" href="{product}" target="_blank" rel="noopener">{E(c["p"][0]["b"][0])} <svg><use href="#arr"/></svg></a>',
         f'<a class="btn btn-g" href="{up}kervan/">{E(c["p"][1]["b"][0])} <svg><use href="#arr"/></svg></a>',
         f'<a class="btn btn-g" href="{mail}Yeni%20%C5%9Eehir">{E(c["p"][2]["b"][0])} <svg><use href="#arr"/></svg></a>',
     ]
