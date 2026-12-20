@@ -522,3 +522,20 @@ html[dir="rtl"] .hp{left:auto;right:-9999px}
 }
 /* Rusça giriş başlıkları uzun: panele sığsın */
 html[lang="ru"] .kapi-k b{font-size:clamp(26px,3.8vw,64px);max-width:100%}
+/* simetri düzeltmeleri */
+.park{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (max-width:1060px){.park{grid-template-columns:1fr}}
+@media (max-width:620px){
+  .steps{border-top:0}
+  .steps li{border-top:1px solid var(--text)}
+  .steps li::after{top:-4px}
+  .sectors{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .sectors b{grid-column:1/-1;margin:0 0 4px}
+  .sectors span{text-align:center;padding:12px 8px}
+}
+/* Arapça: telefon numarası soldan sağa okunur */
+html[dir="rtl"] a[href^="tel:"]{direction:ltr;unicode-bidi:isolate;display:inline-block}
+@media (max-width:620px){
+  .sectors{align-items:stretch}
+  .sectors span{display:flex;align-items:center;justify-content:center}
+}

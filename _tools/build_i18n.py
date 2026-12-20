@@ -12,7 +12,7 @@ FORM_UC = (
     "https://script.google.com/macros/s/"
     "AKfycbzqE3BDs7AerqoEzg09Fc51mz4zwODu-s0yB2YahgpCKMt5ktrq5copQDoAQX4YwbwhnQ/exec"
 )
-CSS_VER = "1220i"
+CSS_VER = "1221c"
 
 LANG_ORDER = ["tr", "en", "de", "ru", "ar"]
 
@@ -1235,7 +1235,7 @@ def render_page(lang: str) -> str:
       </div>
       <div>
         <h4>{html.escape(c["ftr_h_menu"])}</h4>
-        <ul><li><a href="#kurumsal">{html.escape(c["nav"][0])}</a></li><li><a href="#muhendislik">{html.escape(c["nav"][1])}</a></li><li><a href="#talasli-imalat">{html.escape(c["nav"][2])}</a></li><li><a href="#markamiz-hbot">{html.escape(c["nav"][3])}</a></li><li><a href="#iletisim">{html.escape(c["nav"][4])}</a></li></ul>
+        <ul><li><a href="#kurumsal">{html.escape(c["nav"][0])}</a></li><li><a href="#muhendislik">{html.escape(c["nav"][1])}</a></li><li><a href="#talasli-imalat">{html.escape(c["nav"][2])}</a></li><li><a href="#markamiz-hbot">{html.escape(c["nav"][3])}</a></li><li><a href="{sw_href}">{html.escape(g["sw"])}</a></li><li><a href="#iletisim">{html.escape(c["nav"][4])}</a></li></ul>
       </div>
       <div>
         <h4>{html.escape(c["ftr_h_items"])}</h4>
